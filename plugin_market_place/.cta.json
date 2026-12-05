@@ -1,0 +1,36 @@
+{
+  "bundler": "vite",
+  "projectName": "plugin_market_place",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "npm",
+  "includeExamples": false,
+  "tailwind": true,
+  "projectPreset": "default",
+  "routerOnly": false,
+  "addOnOptions": {
+    "drizzle": {
+      "database": "postgresql"
+    }
+  },
+  "git": true,
+  "install": true,
+  "intent": true,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "eslint",
+    "sentry",
+    "ai",
+    "db",
+    "drizzle",
+    "form",
+    "mcp",
+    "shadcn",
+    "t3env",
+    "better-auth",
+    "oRPC",
+    "store",
+    "tanstack-query"
+  ]
+}

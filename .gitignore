@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Tool state
+.claude-flow/
+
+# Dependencies and build output (any depth)
+node_modules/
+dist/
+dist-ssr/
+.cache/
+.output/
+.nitro/
+.tanstack/
+.vinxi/
+.wrangler/
+
+# Logs and OS/editor junk
+*.log
+.DS_Store
+Thumbs.db
